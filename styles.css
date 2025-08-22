@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base dark theme */
+@layer base {
+	html { color-scheme: dark; }
+	body { @apply bg-jungle text-gray-100 font-sans; }
+	.font-display { @apply font-display; }
+}
+
+/* Simple utilities */
+@layer components {
+	/* These classes are written as plain CSS so they work without a Tailwind build step */
+	.card { border-radius: 0.5rem; border: 1px solid rgba(31,59,43,.4); background-color: var(--tw-color-canopy, #0f2a1d); padding: 1rem; box-shadow: 0 1px 1px rgba(0,0,0,.1); }
+	.btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 0.375rem; padding: 0.5rem 1rem; font-size: .875rem; font-weight: 500; background-color: var(--tw-color-moss, #1f3b2b); color: #f3f4f6; }
+	.btn:hover { background-color: #166534; }
+	.btn:focus { outline: 2px solid #fbbf24; outline-offset: 2px; }
+	.btn:disabled { opacity: .5; pointer-events: none; }
+	.link { color: #fcd34d; }
+	.link:hover { color: #f59e0b; }
+}
+
+/* Image card helpers */
+.image-card { position: relative; overflow: hidden; border-radius: 0.5rem; border: 1px solid rgba(31,59,43,.4); background-color: var(--tw-color-canopy, #0f2a1d); }
+.image-card img { width: 100%; height: 12rem; object-fit: cover; display: block; filter: saturate(0.9) contrast(1.05); }
+.image-card .content { padding: 1rem; }
+.image-card:hover img { transform: scale(1.03); transition: transform .3s ease; }
+
+/* Film page hero image */
+.film-hero-image { position: relative; overflow: hidden; border-radius: 0.5rem; border: 1px solid rgba(31,59,43,.4); background-color: var(--tw-color-canopy, #0f2a1d); height: 100%; min-height: 500px; }
+.film-hero-image img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(0.9) contrast(1.05); }
+.film-hero-image:hover img { transform: scale(1.02); transition: transform .3s ease; }
+
+/* Actor portrait cards */
+.actor-card { position: relative; overflow: hidden; border-radius: 0.75rem; border: 2px solid rgba(251,191,36,0.3); background-color: var(--tw-color-canopy, #0f2a1d); transition: all 0.3s ease; }
+.actor-card:hover { border-color: rgba(251,191,36,0.6); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,0.3); }
+.actor-card img { width: 100%; height: 16rem; object-fit: cover; object-position: top; display: block; filter: saturate(1.1) contrast(1.1); }
+.actor-card .content { padding: 1.25rem; background: linear-gradient(to top, rgba(11,29,20,0.95), rgba(11,29,20,0.7)); }
+.actor-card:hover img { transform: scale(1.05); transition: transform .3s ease; }
+
+/* Merchandise product cards */
+.product-card { position: relative; overflow: hidden; border-radius: 0.5rem; border: 1px solid rgba(31,59,43,.4); background-color: var(--tw-color-canopy, #0f2a1d); transition: all 0.3s ease; display: flex; flex-direction: column; }
+.product-card:hover { border-color: rgba(251,191,36,0.4); transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0,0,0,0.4); }
+.product-card img { width: 100%; height: 14rem; object-fit: cover; display: block; filter: saturate(0.95) contrast(1.05); }
+.product-card .content { padding: 1rem; flex-grow: 1; display: flex; flex-direction: column; }
+.product-card .content > div:last-child { margin-top: auto; }
+.product-card:hover img { transform: scale(1.03); transition: transform .3s ease; }

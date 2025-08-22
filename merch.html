@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Merchandise • Jumanji</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="styles.css" />
+	<meta name="color-scheme" content="dark" />
+    <style>
+      :root { --tw-color-jungle:#0b1d14; --tw-color-moss:#1f3b2b; --tw-color-canopy:#0f2a1d; }
+      .bg-jungle{background-color:var(--tw-color-jungle)}
+      .bg-canopy{background-color:var(--tw-color-canopy)}
+      .border-moss\/40{border-color:rgba(31,59,43,.4)}
+    </style>
+</head>
+<body>
+	<div id="app-header"></div>
+	<main class="mx-auto max-w-6xl px-4 py-10">
+		<h1 class="font-display text-3xl text-amber-300">Merchandise</h1>
+		<p class="mt-2 text-gray-300">Fictional showcase for academic purposes.</p>
+		<section class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+			<article class="product-card">
+				<img alt="Wooden game board" src="https://i.pinimg.com/736x/08/83/27/08832793116091b81aa86c41a9ea9625.jpg" />
+				<div class="content">
+					<h2 class="font-semibold text-amber-200">Jumanji Board (Replica)</h2>
+					<p class="mt-2 text-gray-300">Display-only prop board with etched details.</p>
+					<div class="pt-4">
+						<button class="btn" aria-label="Add board to cart" disabled>Add to cart</button>
+					</div>
+				</div>
+			</article>
+			<article class="product-card">
+				<img alt="Star map" src="https://i.pinimg.com/1200x/c5/25/54/c52554030f63922ee092c4bc5f64a384.jpg" />
+				<div class="content">
+					<h2 class="font-semibold text-amber-200">Zathura Star Map Poster</h2>
+					<p class="mt-2 text-gray-300">Matte finish, 18×24 in.</p>
+					<div class="pt-4">
+						<button class="btn" disabled>Add to cart</button>
+					</div>
+				</div>
+			</article>
+			<article class="product-card">
+				<img alt="Black tee" src="https://i.pinimg.com/736x/4b/c7/31/4bc73157fdf69c55823b19375e1c992b.jpg" />
+				<div class="content">
+					<h2 class="font-semibold text-amber-200">Welcome to the Jungle Tee</h2>
+					<p class="mt-2 text-gray-300">Black, unisex sizes.</p>
+					<div class="pt-4">
+						<button class="btn" disabled>Add to cart</button>
+					</div>
+				</div>
+			</article>
+		</section>
+	</main>
+	<div id="app-footer"></div>
+	<script src="./assets/components.js"></script>
+</body>
+</html>
+
+

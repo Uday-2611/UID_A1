@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Contact • Jumanji</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="styles.css" />
+	<meta name="color-scheme" content="dark" />
+    <style>
+      :root { --tw-color-jungle:#0b1d14; --tw-color-moss:#1f3b2b; --tw-color-canopy:#0f2a1d; }
+      .bg-jungle{background-color:var(--tw-color-jungle)}
+      .bg-canopy{background-color:var(--tw-color-canopy)}
+      .border-moss\/40{border-color:rgba(31,59,43,.4)}
+    </style>
+</head>
+<body>
+	<div id="app-header"></div>
+	<main class="mx-auto max-w-2xl px-4 py-10">
+		<h1 class="font-display text-3xl text-amber-300">Contact Us</h1>
+		<p class="mt-2 text-gray-300">Send a message about the franchise site.</p>
+		<form class="mt-8 space-y-4 card" id="contact-form" novalidate>
+			<div>
+				<label for="name" class="block text-sm">Name</label>
+				<input id="name" name="name" type="text" required aria-required="true" class="mt-1 w-full rounded-md bg-jungle border border-moss/40 px-3 py-2" />
+			</div>
+			<div>
+				<label for="email" class="block text-sm">Email</label>
+				<input id="email" name="email" type="email" required aria-required="true" class="mt-1 w-full rounded-md bg-jungle border border-moss/40 px-3 py-2" />
+			</div>
+			<div>
+				<label for="message" class="block text-sm">Message</label>
+				<textarea id="message" name="message" rows="4" required aria-required="true" class="mt-1 w-full rounded-md bg-jungle border border-moss/40 px-3 py-2"></textarea>
+			</div>
+			<button class="btn" type="submit">Send</button>
+			<p id="form-status" class="sr-only" role="status"></p>
+		</form>
+	</main>
+	<div id="app-footer"></div>
+	<script src="./assets/components.js"></script>
+	<script>
+		document.getElementById('contact-form').addEventListener('submit', function(e){
+			e.preventDefault();
+			const status = document.getElementById('form-status');
+			status.classList.remove('sr-only');
+			status.textContent = 'Thanks! Your message has been recorded locally.';
+			this.reset();
+		});
+	</script>
+</body>
+</html>
+
+

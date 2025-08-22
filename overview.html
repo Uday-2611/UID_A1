@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Franchise Overview • Jumanji</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="styles.css" />
+	<meta name="color-scheme" content="dark" />
+    <style>
+      :root { --tw-color-jungle:#0b1d14; --tw-color-moss:#1f3b2b; --tw-color-canopy:#0f2a1d; }
+      .bg-jungle{background-color:var(--tw-color-jungle)}
+      .bg-canopy{background-color:var(--tw-color-canopy)}
+      .border-moss\/40{border-color:rgba(31,59,43,.4)}
+    </style>
+</head>
+<body>
+	<div id="app-header"></div>
+	<main class="mx-auto max-w-6xl px-4 py-10">
+		<h1 class="font-display text-3xl text-amber-300">Franchise Overview</h1>
+		<p class="mt-2 text-gray-300">A journey from a mysterious board game to modern video-game adventures, spanning worlds and generations.</p>
+		<section class="mt-8 grid gap-6 md:grid-cols-2">
+			<a href="film-1995.html" class="image-card">
+				<img alt="Board game texture" src="https://i.pinimg.com/736x/a2/17/fb/a217fb426973ad83d1f2ddd97ba6e33a.jpg" />
+				<div class="content">
+					<h2 class="font-semibold text-amber-200">Jumanji (1995)</h2>
+					<p class="mt-2 text-gray-300">A magical board game unleashes jungle chaos into the real world.</p>
+				</div>
+			</a>
+			<a href="film-2005.html" class="image-card">
+				<img alt="Galaxy" src="https://i.pinimg.com/1200x/bb/0b/c1/bb0bc16393f3bf96102ba41b7591ab1f.jpg" />
+				<div class="content">
+					<h2 class="font-semibold text-amber-200">Zathura (2005)</h2>
+					<p class="mt-2 text-gray-300">A space-themed game sends two brothers on a cosmic odyssey.</p>
+				</div>
+			</a>
+			<a href="film-2017.html" class="image-card">
+				<img alt="Jungle" src="https://i.pinimg.com/736x/48/67/d9/4867d947b3f7206655e10eaa82d4e6fd.jpg" />
+				<div class="content">
+					<h2 class="font-semibold text-amber-200">Welcome to the Jungle (2017)</h2>
+					<p class="mt-2 text-gray-300">Four teens get pulled into a video-game world with new avatars.</p>
+				</div>
+			</a>
+			<a href="film-2019.html" class="image-card">
+				<img alt="Dunes" src="https://i.pinimg.com/1200x/e6/80/ed/e680edcb67e57793e168100f14dd1aae.jpg" />
+				<div class="content">
+					<h2 class="font-semibold text-amber-200">The Next Level (2019)</h2>
+					<p class="mt-2 text-gray-300">The group returns to rescue a friend, facing altered rules and bodies.</p>
+				</div>
+			</a>
+		</section>
+
+		<section class="mt-12">
+			<h2 class="font-display text-2xl text-amber-300">Timeline</h2>
+			<ol class="mt-4 space-y-4 border-l border-moss/40 pl-4">
+				<li>
+					<div class="text-xs text-gray-400">1995</div>
+					<div>Jumanji introduces the cursed board game.</div>
+				</li>
+				<li>
+					<div class="text-xs text-gray-400">2005</div>
+					<div>Zathura expands the universe into space adventure.</div>
+				</li>
+				<li>
+					<div class="text-xs text-gray-400">2017</div>
+					<div>Franchise rebooted as a video game with avatar mechanics.</div>
+				</li>
+				<li>
+					<div class="text-xs text-gray-400">2019</div>
+					<div>Sequel raises the stakes with shifting identities.</div>
+				</li>
+			</ol>
+		</section>
+	</main>
+	<div id="app-footer"></div>
+	<script src="./assets/components.js"></script>
+</body>
+</html>
+
+

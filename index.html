@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Jumanji Franchise</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="styles.css" />
+	<meta name="color-scheme" content="dark" />
+	<meta name="description" content="Explore the Jumanji films: plots, characters, cast, and merch." />
+    <style>
+      /* Tailwind CDN theme extension shim for custom colors */
+      :root { --tw-color-jungle:#0b1d14; --tw-color-moss:#1f3b2b; --tw-color-canopy:#0f2a1d; }
+      .bg-jungle{background-color:var(--tw-color-jungle)}
+      .bg-canopy{background-color:var(--tw-color-canopy)}
+      .border-moss\/40{border-color:rgba(31,59,43,.4)}
+    </style>
+</head>
+<body>
+	<div id="app-header"></div>
+	<main>
+		<section class="mx-auto max-w-6xl px-4 py-12">
+			<div class="grid gap-8 md:grid-cols-2 md:items-center">
+				<div>
+					<h1 class="font-display text-4xl font-extrabold text-amber-300 md:text-5xl">Welcome to the Jumanji Universe</h1>
+					<p class="mt-4 text-gray-300">Embark on adventures across jungles and galaxies. Discover plots, characters, cast, and official merch for every film.</p>
+					<div class="mt-6 flex gap-3">
+						<a class="btn" href="overview.html">Explore Franchise</a>
+						<a class="btn" href="cast.html">Meet the Cast</a>
+					</div>
+				</div>
+				<div class="grid gap-4 sm:grid-cols-2">
+					<a href="film-1995.html" class="image-card focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400">
+						<img alt="Jumanji board texture" src="https://i.pinimg.com/736x/e5/87/05/e5870562ee485f1422711e94cf22b859.jpg" />
+						<div class="content">
+							<h3 class="font-semibold text-amber-200">Jumanji (1995)</h3>
+							<p class="text-sm text-gray-300">The board game that started it all.</p>
+						</div>
+					</a>
+					<a href="film-2005.html" class="image-card">
+						<img alt="Space stars" src="https://i.pinimg.com/736x/e8/ff/a3/e8ffa3692f95206d24b1e8405890583e.jpg" />
+						<div class="content">
+							<h3 class="font-semibold text-amber-200">Zathura (2005)</h3>
+							<p class="text-sm text-gray-300">A cosmic adventure at home.</p>
+						</div>
+					</a>
+					<a href="film-2017.html" class="image-card">
+						<img alt="Jungle canopy" src="https://i.pinimg.com/1200x/de/a3/93/dea393d4cf014012e1a0525e62245225.jpg" />
+						<div class="content">
+							<h3 class="font-semibold text-amber-200">Welcome to the Jungle (2017)</h3>
+							<p class="text-sm text-gray-300">Avatars, abilities, and peril.</p>
+						</div>
+					</a>
+					<a href="film-2019.html" class="image-card">
+						<img alt="Desert dunes" src="https://i.pinimg.com/1200x/af/c2/37/afc2370976a97f6fef627d06201dac4e.jpg" />
+						<div class="content">
+							<h3 class="font-semibold text-amber-200">The Next Level (2019)</h3>
+							<p class="text-sm text-gray-300">New rules. New worlds.</p>
+						</div>
+					</a>
+				</div>
+			</div>
+		</section>
+	</main>
+	<div id="app-footer"></div>
+	<script src="./assets/components.js"></script>
+</body>
+</html>
+
+
